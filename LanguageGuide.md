@@ -12,7 +12,7 @@ Shells and most other dynamic languages can also be used.
 Comments starting with `/*` will continue until a `*/` has been encountered.  Comments starting
 with `//` or `#` will continue until the end-of-line.
 
-    /* 
+    /*
        This is a multi-lined
        command.
     */
@@ -85,8 +85,8 @@ side of the lifeline:
 
 Each diagram can have a title, which can be specified using the `title` keyword:
 
-    title: My Client Server example
-    
+    title: My Client Server Example
+
     Client->Server: Send request
     Server->Client: Return response
 
@@ -278,7 +278,7 @@ that follow it:
     style participant (
         color="red"
     )
-    
+
     participant Red
     participant AlsoRed: I am\nalso red
 
