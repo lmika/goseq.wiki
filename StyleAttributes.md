@@ -31,6 +31,7 @@ The following style attributes can be applied to participants:
     - `"none"`: do not use an icon for this participant.  This is the default.
     - `"human"`: use a stick-figure person as the icon for this participant.
     - `"cylinder"`: use a cylinder as the icon for this participant.
+    - `"cloud"`: use a cloud as the icon for this participant.
 - **lifeline**: What to display for the lifeline of the participant.  Can be either:
     - `"none"`: do not display the lifeline of the participant.
     - `"dashed"`: display a dashed line as the lifeline of the participant.  This is the default.

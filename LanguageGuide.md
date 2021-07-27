@@ -81,6 +81,17 @@ side of the lifeline:
 
 ![selfRefActions](selfRefActions.png)
 
+## Titles
+
+Each diagram can have a title, which can be specified using the `title` keyword:
+
+    title: My Client Server example
+    
+    Client->Server: Send request
+    Server->Client: Return response
+
+![title](title.png)
+
 ## Participants
 
 Participants can be explicitly declared using the `participant` keyword.  This is not required as any
