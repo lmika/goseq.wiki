@@ -21,6 +21,21 @@ with `//` or `#` will continue until the end-of-line.
 
     # This is also a single line comment.
 
+### Processing Instructions
+
+Comments that begin with `#!` declare a processing instruction, which can be used to configure how the sequence diagram
+is to be generated.  It is less about what the diagram should look like, and may be specific to the particular parser
+and generator, which is why these are configured as comments instead of regular statements.
+
+Goseq uses processing instructions to configure the output filename of a diagram.  This can be done by adding a processing instruction of the form `#!goseq <output-filename>`.  When present in the diagram, the generated SVG file will be saved to a file instead of written out to stdout.
+
+    #!goseq output.svg
+    #
+    # This diagram will be saved to output.svg, instead of being written to stdout by default.
+    
+    Client->Server: Send request
+    Server->Client: Return response
+
 ## Actions
 
 An action is an exchange between two participants.  Actions are defined by specifying the source participant
@@ -232,7 +247,7 @@ using the `note` keyword, which takes one or two actors and a remark:
 ### Horizontal Dividers
 
 Horizontal dividers can be added to vertically separate parts of the diagram.  There are three
-types of dividers: `gap`, `frame` or `line`.  Dividers can also have an optional comment, which
+types of dividers: `gap`, `spacer`, `frame` or `line`.  Dividers can also have an optional comment, which
 will appear within the centre of the divider itself:
 
     Client->Server: Is it ready?
