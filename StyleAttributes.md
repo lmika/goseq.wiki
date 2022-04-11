@@ -36,3 +36,9 @@ The following style attributes can be applied to participants:
     - `"none"`: do not display the lifeline of the participant.
     - `"dashed"`: display a dashed line as the lifeline of the participant.  This is the default.
 - **textcolor**: Sets the text colour of the participant.  Can be any valid SVG colour and defaults to the participant colour.
+
+## Blocks
+
+The following style attributes can be applied to blocks:
+
+- **fullwidth**: Whether the block should take up the full width of the diagram.  Can be either `"true"` or `"false"`.  Default is `"false"`.

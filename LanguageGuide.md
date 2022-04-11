@@ -228,6 +228,45 @@ A sequence of actions that may be executed multiple times can be represented usi
 
 ![loopBlock](loopBlock.png)
 
+### Generic Blocks
+
+A block without any prefix can be represented using the `block` keyword:
+
+    Client->Proxy: Make a request
+    block: within DMZ
+        Proxy->Backend: Forward request
+        Backend->Proxy: Return response
+    end
+    Proxy->Client: Forward response
+
+![genericBlock](genericBlock.png)
+
+### Block Attributes
+
+Characteristics of blocks can be modified with style attributes, which appear after the
+block directive:
+
+    Client->Proxy: Make a request
+    opt: backend is active
+        Proxy->Backend: Forward request
+        Backend->Proxy: Return response
+    end
+    Proxy->Client: Forward response
+
+![genericBlock1](genericBlock1.png)
+
+    Client->Proxy: Make a request
+    opt(fullwidth="true"): backend is active
+        Proxy->Backend: Forward request
+        Backend->Proxy: Return response
+    end
+    Proxy->Client: Forward response
+
+![genericBlock2](genericBlock2.png)
+
+See [Style Attributes](StyleAttributes) for a list of possible style attributes that can be applied to blocks.
+
+
 ## Other Annotations
 
 The following annotations can be added to the diagram.
