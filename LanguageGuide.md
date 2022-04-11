@@ -253,7 +253,7 @@ block directive:
     end
     Proxy->Client: Forward response
 
-![genericBlock1](genericBlock1.png)
+![blockAttribute1](blockAttribute1.png)
 
     Client->Proxy: Make a request
     opt(fullwidth="true"): backend is active
@@ -262,7 +262,7 @@ block directive:
     end
     Proxy->Client: Forward response
 
-![genericBlock2](genericBlock2.png)
+![blockAttribute2](blockAttribute2.png)
 
 See [Style Attributes](StyleAttributes) for a list of possible style attributes that can be applied to blocks.
 
